@@ -1,4 +1,4 @@
-const Usuario = require("../models/Usuario"); // si tu archivo es usuario.js, cambia a ../models/usuario
+const Usuario = require("../models/usuario"); // si tu archivo es usuario.js, cambia a ../models/usuario
 
 const listarUsuarios = async (req, res, next) => {
   try {
