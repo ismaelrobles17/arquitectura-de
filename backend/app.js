@@ -15,6 +15,13 @@ const app = express();
 
 app.use(cors());
 app.use(express.json()); // ✅ para leer req.body
+app.get("/", (req, res) => {
+  res.json({
+    api: "Arquitectura Dev API",
+    status: "running",
+    version: "1.0"
+  });
+});
 
 // ✅ Rutas
 app.use("/api/auth", authRoutes);
